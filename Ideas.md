@@ -13,5 +13,16 @@ Our target audience will be anyone who wants to play a nice, simple game of ches
 Our site will leverage the chessboard.js API to produce an interactive chess board on-screen.  This API will enable us to easily produce mobile-friendly chess graphics and board serializations (FEN strings).  On the back-end, in addition to true multi-player game-play, we may additionally run an open-source chess-engine like Blowfish to facilitate human-computer matches.
 
 # Ni.Recipes
+**Problem Statement:**
+Have you ever wanted to be able to share recipes with your friends? How about pin recipes from both your friends and renowned chefs for later use? You may think that Pinterest and Facebook can provide this necessary feature, however, do you really want to have to sort through all the other irrelevant stuff on those sites? Of course not. The problem is that there is no designated web application that makes it easy, convenient, and fun to share, discover, and organize food recipes.
+
+**Target Audience:**
+The target audience is very broad, spanning primarily young adults and adults. This group of people is part of a more tech-savvy generation, and could find great use in a web application that provides the easy sharing and organization of recipes. Furthermore, young adults and adults tend to cook their own meals, as opposed to children and teenagers who usually don't do much of the cooking themselves. Also, the young adult and adult age group is very socially integrated, many of them using social media accounts like Facebook and Instagram; this would make the social aspect of the recipe sharing application attractive to this target audience.
+
+**Solution Proposal:**
+The proposed solution is to create web application that will be used for exploring new recipes, saving new recipes to your account for later use, organizing recipes, discovering recipes that your friends like, and sharing/recommending recipes that you've enjoyed with your friends. A user would create an account, where they would have their own profile for pinning recipes that they enjoyed, whether they are existing or new. The user would also be able to organize their recipes by categories that they create themselves, such as 'Vegan' or 'High Protein.' They would also be able to recommend recipes to their friends, who would receive a notification on their own profile. There would also be a search mechanism for discovering existing recipes from an established database of recipes. Finally, users would be able to follow their friends in order to easily navigate to their profiles to see their recommendations.
+
+**Data Source:**
+We will be using either the Edamam or the Food2Fork APIs. Both are public APIs, however they do require an API key. Both are APIs that provide a recipe search, and would provide a way for users to search on different recipes. None of the data for the existing recipes retrieved from the API would be stored in the application host database. Instead, the only recipes that are stored will be those created by the user.
 
 # Whatever Alice Thought Of

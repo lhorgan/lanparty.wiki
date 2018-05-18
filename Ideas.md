@@ -25,4 +25,11 @@ The proposed solution is to create web application that will be used for explori
 **Data Source:**
 We will be using either the Edamam or the Food2Fork APIs. Both are public APIs, however they do require an API key. Both are APIs that provide a recipe search, and would provide a way for users to search on different recipes. None of the data for the existing recipes retrieved from the API would be stored in the application host database. Instead, the only recipes that are stored will be those created by the user.
 
-# Whatever Alice Thought Of
+# Preview Upcoming Concerts with a Playlist
+Love live music? You probably already know all about concerts by your favorite bands, but what if want to explore new artists? Maybe you already use Bandsintown or Songkick to give you recommendations, but you want to make sure you're actually interested in a concert before you go, and don't have time to explore all the artists one by one. What if there was a way to listen to a lot of these new artists at once, so you can find ones you might actually like, without having to put in the effort?
+
+Tech savvy music lovers who are always down for a concert might be interested in something that could create a playlist with all of these artists who are coming to their area. They'd most likely be on the younger side, and probably have accounts on popular streaming music sites like Spotify, and popular concert finder sites like Bandsintown. 
+
+Upon visiting the site, an unregistered user could enter their zipcode, a mile radius, and a date range, and get an embedded, newly created Spotify playlist containing a few of the top/most recent songs from all of the artists coming to their area in that time frame. They might be able to filter the playlist by genre, as well. When they create an account, or possibly link their Spotify account, they can create more complex playlists. They can mark their interest in an upcoming concert, which would add music to a separate 'interested' playlist. They could save these playlists to their Spotify account. Depending on how difficult it would be to implement, it would be interesting to look into creating a playlist that automatically updates weekly or so based on new upcoming concerts. 
+
+This site would use the Bandsintown API to find upcoming concerts in a users' area, and the Spotify API to create playlists, get song and artist info (genre, mood, etc). 

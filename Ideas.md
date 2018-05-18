@@ -12,7 +12,7 @@ Our target audience will be anyone who wants to play a nice, simple game of ches
 
 Our site will leverage the chessboard.js API to produce an interactive chess board on-screen.  This API will enable us to easily produce mobile-friendly chess graphics and board serializations (FEN strings).  On the back-end, in addition to true multi-player game-play, we may additionally run an open-source chess-engine like Blowfish to facilitate human-computer matches.
 
-# Ni.Recipes
+# Recipes
 **Problem Statement:**
 Have you ever wanted to be able to share recipes with your friends? How about pin recipes from both your friends and renowned chefs for later use? You may think that Pinterest and Facebook can provide this necessary feature, however, do you really want to have to sort through all the other irrelevant stuff on those sites? Of course not. The problem is that there is no designated web application that makes it easy, convenient, and fun to share, discover, and organize food recipes.
 

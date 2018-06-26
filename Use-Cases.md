@@ -1,1 +1,3 @@
-Hello
+# User Roles
+## Anonymous User
+Visit the homepage (https://webdevprojectlanparty.herokuapp.com/).  To see recipes from Edamam, search for anything.  They've got tons of them.  To see a recipe created by an OpenRecipe user (ie one of us), search "sugar" and select "Candy Skulls".  You'll see four tabs, Overview, Ingredients, Nutrition Info, and Reviews.  You will not be able to save the recipe, endorse it, or write a review without first logging in.

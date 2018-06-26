@@ -13,3 +13,8 @@ Users gain reputation by writing reviews.  If you have written at least one revi
 
 ## Admin
 Admin users have access to a special admin page, where they can create new users, delete existing users, or designate existing users as admins.  Visit the admin page (https://webdevprojectlanparty.herokuapp.com/admin).  The site will yell at you because you're not logged in as an admin.  Go back and log in as an admin (user=admin, password=admin).  Visit the admin page again.  You will see a list of users.  If you want to test saving/deleting, please only do so with new users you create yourself using the form at the bottom of the page.  Deleting any of the existing users will also delete their data and break the tests we've outlined.
+
+# Use Cases
+## User to User
+Log in as me again (username=luke, password=horgan).  On my profile page, you'll see I'm following our admin user, and that Alice is following me.  But I'm not following Alice!  Click on Alice's username in the "Followers" box to visit her profile page.  Then click the "Follow" button.  If you return to my profile page, you'll now see that Alice is my list of followed users.
+

@@ -1,3 +1,9 @@
 # User Roles
 ## Anonymous User
 Visit the homepage (https://webdevprojectlanparty.herokuapp.com/).  To see recipes from Edamam, search for anything.  They've got tons of them.  To see a recipe created by an OpenRecipe user (ie one of us), search "sugar" and select "Candy Skulls".  You'll see four tabs, Overview, Ingredients, Nutrition Info, and Reviews.  You will not be able to save the recipe, endorse it, or write a review without first logging in.
+
+## Standard User
+Click the login button on the navbar.  Log in as me (username=luke, password=horgan).  Again, search for any recipe.  Now, when you click on a recipe, you should be able to save it.  You should also be able to write reviews of your (my?) own.  If you click my name in the navbar, you'll wind up on the profile page, where you can see all the recipes I'e saved and created, as well as any users I'm following or who are following me.  You can click on any of those users to see their profile pages.
+
+## Chef
+Click the logout button.  Now, log in as Alice.  Alice is a verified chef, so she can do everything a normal user can do, but she can also ENDORSE recipes.  To endorse a recipe, just search for it and then click the endorse button (next to the save button). Now, when other users search for the same recipe, they'll see a count of its endorsements.

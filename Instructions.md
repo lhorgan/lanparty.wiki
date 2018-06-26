@@ -16,3 +16,6 @@ You're already on Alice's profile page.  You should be able to see a list of all
 
 ## User Creates a Recipe
 And now, for the grand finale.  From Alice's profile page (assuming you're still logged in as Alice), click the "Create Recipe" button (top right corner, green).  Follow the instructions in the modal.  Be sure to give it a name.  Don't save the recipe with any empty ingredients, please.  It might cause problems.  Once you've created your recipe, you will be able to search for it just like any other.  User-created recipes are indexed by the component ingredients, not by their title.  So, if you create a recipe for Happiness that includes "delusion", search "delusion".
+
+## Admin stuff
+Log in as the admin user (username=admin, password=admin).  Then visit the admin page, as detailed in the user role Wiki page you read earlier.  Admins can create users and edit their privileges.  They can also delete users.  Please do not delete any of our test users.  Instead, create new ones and delete those.

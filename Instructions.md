@@ -13,3 +13,6 @@ Log in as any user.  We'll pick Alice, because Alice is cool (username=alice, pa
 
 ## User Views Self-associated Users
 You're already on Alice's profile page.  You should be able to see a list of all the users she follows, as well as a list of the users who follow her (which now includes Luke).  Click on any of those users to see more information about them.
+
+## User Creates a Recipe
+And now, for the grand finale.  From Alice's profile page (assuming you're still logged in as Alice), click the "Create Recipe" button (top right corner, green).  Follow the instructions in the modal.  Be sure to give it a name.  Don't save the recipe with any empty ingredients, please.  It might cause problems.  Once you've created your recipe, you will be able to search for it just like any other.  User-created recipes are indexed by the component ingredients, not by their title.  So, if you create a recipe for Happiness that includes "delusion", search "delusion".
